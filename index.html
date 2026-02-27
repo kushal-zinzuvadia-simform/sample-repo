@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Flipkart Skeleton UI – This project recreates Flipkart’s main homepage as a single-page skeleton UI, highlighting structured layout and realistic placeholders.">
+    <meta name="keywords" content="Flipkart UI Clone, Frontend Practice, HTML CSS Project, Skeleton Layout">
+    <meta name="author" content="Kushal Zinzuvadia">
+
+    <!-- Open graph meta tags -->
+    <meta property="og:title" content="Flipkart Layout | Responsive Products Home Page Skeleton UI">
+    <meta property="og:description"
+        content="Flipkart Skeleton UI – This project recreates Flipkart’s main homepage as a single-page skeleton UI, highlighting structured layout and realistic placeholders.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="/assets/image/flipkart_cover_page.png">
+
+    <!-- Twitter meta tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Flipkart Layout | Responsive Products Home Page Skeleton UI">
+    <meta name="twitter:description"
+        content="Flipkart Skeleton UI – This project recreates Flipkart’s main homepage as a single-page skeleton UI, highlighting structured layout and realistic placeholders.">
+    <meta name="twitter:image" content="/assets/image/flipkart_cover_page.png">
+
+    <link rel="icon" href="/assets/icon/flipkart.svg">
+    <link rel="stylesheet" href="/styles/style.css">
+    <link rel="stylesheet" href="/styles/header.css">
+    <link rel="stylesheet" href="/styles/main.css">
+    <title>Flipkart Layout | Responsive Products Home Page Skeleton UI</title>
+</head>
+
+<body>
+    <header>
+        <div class="header-top">
+            <div class="container flex-center">
+                <div class="header-section flex-center header-section--left">
+                    <!-- Logo -->
+                    <a href="/" class="logo-link flex-center" aria-label="Flipkart Home">
+                        <img src="/assets/icon/flipkart-header.svg" alt="Flipkart logo" class="logo-image">
+                    </a>
+
+                    <!-- Search Bar -->
+                    <div class="searchbar-wrapper">
+                        <form role="search" action="#">
+                            <input type="text" class="searchbar-input"
+                                placeholder="Search for products, brands and more"
+                                aria-label="Search for products, brands and more">
+                        </form>
+                        <button class="searchbar-button flex-center" type="button" aria-label="Search">
+                            <img src="/assets/icon/search.svg" alt="Search">
+                        </button>
+                    </div>
+                </div>
+
+                <div class="header-section flex-center">
+                    <!-- Login Button -->
+                    <a href="#" class="login-button">
+                        Login
+                    </a>
+
+                    <a href="#" class="header-link flex-center more-link">
+                        <span>More</span>
+                        <img src="/assets/icon/dropdown.svg" alt="" aria-hidden="true">
+                    </a>
+
+                    <a href="#" class="header-link flex-center cart-link">
+                        <img src="/assets/icon/cart.svg" alt="" aria-hidden="true">
+                        <span>Cart</span>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="header-bottom">
+            <div class="container flex-center">
+                <nav class="categories-nav">
+                    <div class="categories-wrapper flex-center">
+
+                        <a href="#" class="category-item flex-center" aria-label="Top offers">
+                            <img src="/assets/image/categories/top-offers.svg" alt="Offers">
+                            <span>Top Offers</span>
+                        </a>
+
+                        <a href="#" class="category-item flex-center" aria-label="Grocery">
+                            <img src="/assets/image/categories/grocery.svg" alt="Shop Grocery items">
+                            <span>Grocery</span>
+                        </a>
+
+                        <a href="#" class="category-item flex-center" aria-label="Mobiles">
+                            <img src="/assets/image/categories/mobiles.svg" alt="Shop Mobiles">
+                            <span>Mobiles</span>
+                        </a>
+
+                        <a href="#" class="category-item flex-center" aria-label="Fashion">
+                            <img src="/assets/image/categories/fashion.svg" alt="Shop Fashion">
+                            <div class="category-with-dropdown flex-center">
+                                <span>Fashion</span>
+                                <img src="/assets/icon/dropdown-1.svg" class="dropdown-icon" alt="" aria-hidden="true">
+                            </div>
+                        </a>
+
+                        <a href="#" class="category-item flex-center" aria-label="Electronics">
+                            <img src="/assets/image/categories/electronics.svg" alt="Shop Electronics">
+                            <div class="category-with-dropdown flex-center">
+                                <span>Electronics</span>
+                                <img src="/assets/icon/dropdown-1.svg" class="dropdown-icon" alt="" aria-hidden="true">
+                            </div>
+                        </a>
+
+                        <a href="#" class="category-item flex-center" aria-label="Home">
+                            <img src="/assets/image/categories/home.svg" alt="Shop Home essentials">
+                            <div class="category-with-dropdown flex-center">
+                                <span>Home</span>
+                                <img src="/assets/icon/dropdown-1.svg" class="dropdown-icon" alt="" aria-hidden="true">
+                            </div>
+                        </a>
+
+                        <a href="#" class="category-item flex-center" aria-label="Appliances">
+                            <img src="/assets/image/categories/appliances.svg" alt="Electronic appliances">
+                            <div class="category-with-dropdown flex-center">
+                                <span>Appliances</span>
+                                <img src="/assets/icon/dropdown-1.svg" class="dropdown-icon" alt="" aria-hidden="true">
+                            </div>
+                        </a>
+
+                        <a href="#" class="category-item flex-center" aria-label="Travel">
+                            <img src="/assets/image/categories/travel.svg" alt="Travel essentials">
+                            <span>Travel</span>
+                        </a>
+
+                        <a href="#" class="category-item flex-center" aria-label="Beauty, Toys & more">
+                            <img src="/assets/image/categories/beauty-toys.svg" alt="Shop Beauty, Toys & more items">
+                            <div class="category-with-dropdown flex-center">
+                                <span>Beauty, Toys & More</span>
+                                <img src="/assets/icon/dropdown-1.svg" class="dropdown-icon" aria-hidden="true" alt="">
+                            </div>
+                        </a>
+
+                    </div>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Deals of the Day -->
+        <section class="product-section">
+            <div class="product-wrapper">
+
+                <div class="product-content">
+
+                    <div class="announcement">
+                        <div class="announcement-left">
+                            <h2>Deals of the Day</h2>
+                            <img src="/assets/icon/clock.svg" alt="" aria-hidden="true" class=" clock">
+                            <time class="timer" datetime="PT22H07M36S">
+                                22 : 07 : 36 Left
+                            </time>
+                        </div>
+                        <button type="button" class="view-all-btn">VIEW ALL</button>
+                    </div>
+
+                    <div class="product-feed deals">
+
+                        <a href="#" class="product-card">
+                            <div class="product-image">
+                                <img src="/assets/image/products/watch.png"
+                                    alt="Casio, Fastrack, Sonata, Timex, Titan watches">
+                            </div>
+                            <div class="product-info">
+                                <p class="title">Casio, Fastrack, Sonata, Timex, Titan</p>
+                                <p class="offer">Upto 80% + Extra 10% Off</p>
+                                <p class="subtitle">Knockout Deals!</p>
+                            </div>
+                        </a>
+
+                        <a href="#" class="product-card">
+                            <div class="product-image">
+                                <img src="/assets/image/products/temple.png" alt="home temple">
+                            </div>
+                            <div class="product-info">
+                                <p class="title">Home temples & more</p>
+                                <p class="offer">Extra 10% off</p>
+                                <p class="subtitle">Space Saving furniture</p>
+                            </div>
+                        </a>
+
+                        <a href="#" class="product-card">
+                            <div class="product-image">
+                                <img src="/assets/image/products/tablet-cover.png" alt="tablet case">
+                            </div>
+                            <div class="product-info">
+                                <p class="title">Premium Tablet Cases</p>
+                                <p class="offer">Extra 10% Off</p>
+                                <p class="subtitle">For All Top Models</p>
+                            </div>
+                        </a>
+
+                        <a href="#" class="product-card">
+                            <div class="product-image">
+                                <img src="/assets/image/products/watch.png"
+                                    alt="Casio, Fastrack, Sonata, Timex, Titan watches">
+                            </div>
+                            <div class="product-info">
+                                <p class="title">Casio, Fastrack, Sonata, Timex, Titan</p>
+                                <p class="offer">Upto 80% + Extra 10% Off</p>
+                                <p class="subtitle">Knockout Deals!</p>
+                            </div>
+                        </a>
+
+                        <a href="#" class="product-card">
+                            <div class="product-image">
+                                <img src="/assets/image/products/temple.png" alt="home temple">
+                            </div>
+                            <div class="product-info">
+                                <p class="title">Home temples & more</p>
+                                <p class="offer">Extra 10% off</p>
+                                <p class="subtitle">Space Saving furniture</p>
+                            </div>
+                        </a>
+
+                        <a href="#" class="product-card">
+                            <div class="product-image">
+                                <img src="/assets/image/products/tablet-cover.png" alt="tablet case">
+                            </div>
+                            <div class="product-info">
+                                <p class="title">Premium Tablet Cases</p>
+                                <p class="offer">Extra 10% Off</p>
+                                <p class="subtitle">For All Top Models</p>
+                            </div>
+                        </a>
+
+                    </div>
+
+                    <button class="scroll-btn" aria-label="Scroll products right">
+                        &gt;
+                    </button>
+
+                </div>
+
+                <a href="#" class="offer-card">
+                    <img src="/assets/image/products/offer-card.png" alt="offer card">
+                </a>
+
+            </div>
+        </section>
+
+
+        <!-- Books and Music Instruments -->
+        <section class="product-section">
+            <div class="product-wrapper">
+
+                <div class="product-content">
+
+                    <div class="announcement">
+                        <div class="announcement-left column">
+                            <h2>Books And Music Instruments</h2>
+                            <span class="sub-text">Shop now!</span>
+                        </div>
+                        <button type="button" class="view-all-btn">VIEW ALL</button>
+                    </div>
+
+                    <div class="product-feed instruments">
+
+                        <a href="#" class="product-card">
+                            <div class="product-image">
+                                <img src="/assets/image/products/harmonium.png" alt="harmonium">
+                            </div>
+                            <div class="product-info">
+                                <p class="title">Harmoniums</p>
+                                <p class="offer">Upto 60% Off</p>
+                                <p class="subtitle">Shop now!</p>
+                            </div>
+                        </a>
+
+                        <a href="#" class="product-card">
+                            <div class="product-image">
+                                <img src="/assets/image/products/flute.png" alt="flute">
+                            </div>
+                            <div class="product-info">
+                                <p class="title">Flutes</p>
+                                <p class="offer">Upto 80% Off</p>
+                                <p class="subtitle">Shop now!</p>
+                            </div>
+                        </a>
+
+                        <a href="#" class="product-card">
+                            <div class="product-image">
+                                <img src="/assets/image/products/guitar-1.png" alt="guitar">
+                            </div>
+                            <div class="product-info">
+                                <p class="title">Acoustic Guitars</p>
+                                <p class="offer">Starting ₹1799</p>
+                                <p class="subtitle">Juarez, Revel</p>
+                            </div>
+                        </a>
+
+                        <a href="#" class="product-card">
+                            <div class="product-image">
+                                <img src="/assets/image/products/harmonium.png" alt="harmonium">
+                            </div>
+                            <div class="product-info">
+                                <p class="title">Harmoniums</p>
+                                <p class="offer">Upto 60% Off</p>
+                                <p class="subtitle">Shop now!</p>
+                            </div>
+                        </a>
+
+                        <a href="#" class="product-card">
+                            <div class="product-image">
+                                <img src="/assets/image/products/flute.png" alt="flute">
+                            </div>
+                            <div class="product-info">
+                                <p class="title">Flutes</p>
+                                <p class="offer">Upto 80% Off</p>
+                                <p class="subtitle">Shop now!</p>
+                            </div>
+                        </a>
+
+                        <a href="#" class="product-card">
+                            <div class="product-image">
+                                <img src="/assets/image/products/guitar-1.png" alt="guitar">
+                            </div>
+                            <div class="product-info">
+                                <p class="title">Acoustic Guitars</p>
+                                <p class="offer">Starting ₹1799</p>
+                                <p class="subtitle">Juarez, Revel</p>
+                            </div>
+                        </a>
+
+                        <a href="#" class="product-card">
+                            <div class="product-image">
+                                <img src="/assets/image/products/harmonium.png" alt="harmonium">
+                            </div>
+                            <div class="product-info">
+                                <p class="title">Harmoniums</p>
+                                <p class="offer">Upto 60% Off</p>
+                                <p class="subtitle">Shop now!</p>
+                            </div>
+                        </a>
+
+                        <a href="#" class="product-card">
+                            <div class="product-image">
+                                <img src="/assets/image/products/flute.png" alt="flute">
+                            </div>
+                            <div class="product-info">
+                                <p class="title">Flutes</p>
+                                <p class="offer">Upto 80% Off</p>
+                                <p class="subtitle">Shop now!</p>
+                            </div>
+                        </a>
+
+                        <a href="#" class="product-card">
+                            <div class="product-image">
+                                <img src="/assets/image/products/guitar-1.png" alt="guitar">
+                            </div>
+                            <div class="product-info">
+                                <p class="title">Acoustic Guitars</p>
+                                <p class="offer">Starting ₹1799</p>
+                                <p class="subtitle">Juarez, Revel</p>
+                            </div>
+                        </a>
+
+                    </div>
+
+                    <button class="scroll-btn">></button>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+</body>
+
+</html>
